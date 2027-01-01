@@ -18,7 +18,7 @@ Choose by the hardest judgment in the assignment. Use the lightest model that ca
 | Terra (`gpt-6.1-terra`, `high`) | Apply a known procedure, inspect screenshots, reproduce UI issues, analyze routine results, or make localized changes with clear checks. |
 | MAI Code (`mai-code-2`, `high`) | Do cost-sensitive implementation or review when the specification and acceptance checks are clear. |
 | Sol (`gpt-6.2-sol`) or Sonnet (`claude-sonnet-5.6`) | Own implementation once the desired behavior is clear. Trace difficult bugs, plan changes across modules, design tests, and review correctness and reproducibility. |
-| Astra (`gpt-6.3-astra`), Opus (`claude-opus-5.6`), or Fable (`claude-fable-5.2`) | Resolve open research or architecture questions, design experiments, interpret surprising results, and evaluate consequential claims or expensive plans. |
+| Astra (`gpt-6.3-astra`) or Opus (`claude-opus-5.6`) | Resolve open research or architecture questions, design experiments, interpret surprising results, and evaluate consequential claims or expensive plans. |
 
 ## Delegate and integrate
 
@@ -32,7 +32,7 @@ Choose by the hardest judgment in the assignment. Use the lightest model that ca
 ## Arrange an independent review
 
 - Brief a fresh, read-only reviewer on the requirements, exact diff, checks, and known deviations. Withhold the author’s conclusions until the reviewer has formed a judgment. Request prioritized findings backed by reproductions or specific evidence.
-- For subtle or consequential judgments, choose a reviewer at least as capable as the author. Prefer Opus or Fable for consequential OpenAI or MAI work and Astra for consequential Claude work. Sol and Sonnet can review each other’s ordinary implementation. A lighter reviewer at `high` effort or above can check a specific, verifiable question. Escalate unresolved judgments to a peer or stronger model.
+- For subtle or consequential judgments, choose a reviewer at least as capable as the author. Prefer Opus for consequential OpenAI or MAI work and Astra for consequential Claude work. Sol and Sonnet can review each other’s ordinary implementation. A lighter reviewer at `high` effort or above can check a specific, verifiable question. Escalate unresolved judgments to a peer or stronger model.
 - Verify findings and add regression coverage for bugs existing checks missed. Request another review if fixes or integration materially change behavior or design.
 
 ## Hand off a main-model switch

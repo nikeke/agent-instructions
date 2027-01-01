@@ -39,7 +39,6 @@ Verified **2027-01-01**, GitHub Copilot default tier, **USD per 1M tokens**:
 | GPT-6.3 Astra | 8.00 | 0.40 | 10.00 | 40.00 |
 | Claude Sonnet 5.6 | 2.00 | 0.10 | 2.50 | 10.00 |
 | Claude Opus 5.6 | 4.00 | 0.20 | 5.00 | 20.00 |
-| Claude Fable 5.2 | 8.00 | 0.20 | 10.00 | 40.00 |
 | MAI Code 2 | 0.50 | 0.025 | N/A | 2.50 |
 | MAI Code 2 Flash | 0.05 | 0.005 | N/A | 0.25 |
 
