@@ -31,3 +31,7 @@ ln -s "$repo/copilot/skills/tails-network" ~/.copilot/skills/tails-network
 ## Maintenance
 
 Adapt product-specific differences in the relevant client directory. Preserve relative symlinks inside `copilot/skills/`, and run `git diff --check` before committing. The repository has no build or test suite; confirm skill symlink targets and frontmatter directly.
+
+## License
+
+[MIT](LICENSE)
