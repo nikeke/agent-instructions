@@ -43,10 +43,4 @@ Verified **2027-01-01**, GitHub Copilot default tier, **USD per 1M tokens**:
 | MAI Code 2 | 0.50 | 0.025 | N/A | 2.50 |
 | MAI Code 2 Flash | 0.05 | 0.005 | N/A | 0.25 |
 
-For equal token counts, Sol costs 20x Luna except cache reads (10x).
-MAI Code 2 prices are promotional through 2027-05-17; afterward, input/cache-read/output rates become 1.00/0.05/5.00 for Code 2 and 0.10/0.01/0.50 for Code 2 Flash. GitHub lists no separate cache-write price for these models.
-This is a routing reference, not a whole-task estimate or quality guarantee.
-Other models, tiers, and billing modes need their own comparison.
-
 Source: [GitHub Copilot rates](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing).
-Principles: [GitHub delegation guidance](https://docs.github.com/en/copilot/concepts/agent-capabilities/choosing-and-delegating-agent-work/delegating-and-parallelizing-work-with-agents).
