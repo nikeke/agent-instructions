@@ -22,7 +22,7 @@ Outbound TCP goes through Tor. Keep proxy changes local to the command or task a
 
 # Model roles and delegation
 
-- Follow my explicit choices and project-specific rules first. Use scripts and ordinary tools for mechanical work. Keep short tasks and tightly coupled decisions in the current session. At the start of substantial work, decide which judgments to keep and delegate the rest in coherent assignments. Include model cost, cache use, and result integration in that choice; use the dated reference below.
+- Follow my explicit choices and project-specific rules first. Use scripts and ordinary tools for mechanical work. Keep short tasks and tightly coupled decisions in the current session. For substantial work, delegate self-contained assignments when the benefit outweighs briefing and integration costs. Compare total model costs, including cache use, using the dated rates below.
 - Reassess the main model at task start and phase boundaries based on the work that stays with the main session after delegation. Favor Sol for sustained implementation or coordination. Favor Astra for open scientific or architectural decisions, including research design and interpretation around a delegated run. When a switch is warranted, give me a handoff and end the turn so I can switch.
 - Get a fresh, read-only review before committing substantial or sensitive changes. Prefer a comparably capable reviewer from another model family: Claude for OpenAI or MAI work, and OpenAI for Anthropic work. Report the gap if a suitable reviewer is unavailable.
 - Read the `coordinate-agents` skill when preparing a delegation, arranging an independent review, or preparing a main-model handoff.
