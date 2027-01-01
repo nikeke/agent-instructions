@@ -20,14 +20,11 @@ Outbound TCP goes through Tor. Keep proxy changes local to the command or task a
 - Use a Conventional Commits subject of the form `type: imperative summary` or `type(scope): imperative summary`.
 - Include a body after a blank line unless I request a subject-only commit. Explain the changes, decisions, behavior or migration implications, and relevant motivation. Use one `-m` per paragraph or `git commit -F` with real newlines.
 
-# Cost-conscious delegation
+# Model roles and delegation
 
-- Every model uses scripts and ordinary tools first when appropriate. Keep short tasks and tightly dependent reasoning in the current session. Inspect a few script-produced diffs directly; do not delegate trivial operations.
-- When delegation is useful, prefer **GPT-6 Luna (`gpt-6-luna`), max reasoning effort**, unless I choose otherwise. Consider the active model: a substantially cheaper suitable delegate can justify handing off substantial bounded work; a small price gap requires more work to offset overhead. If Luna is active, or the delegate is no cheaper, do not delegate merely to save on model rates. Parallel work, context isolation, specialized capability, or stronger-model assistance can still justify delegation.
-- The parent owns price checks. Reuse prices already in context or the dated reference below; children should not research prices independently. Check once when an unfamiliar model, materially stale reference, or suspected price change affects the decision, then update this reference with verified rates, date, and source. Do not perform a price lookup or speculative break-even calculation before every launch.
-- Count the whole lifecycle: parent planning and briefing, launch calls, child initialization and context, monitoring and steering, result retrieval, stopping or cancellation, review, validation, and retries. Compare total parent-plus-child cost with equally acceptable direct work, including token and cache differences. There is no documented flat launch or stop fee; model calls are token-billed. Also consider elapsed time and user attention.
-- Give each delegate one coherent task, necessary context, concise expected output, acceptance checks, and a stop condition. Use only genuinely useful agents; avoid dependent parallel work, shared-file edit conflicts, trivial worker pools, and duplicate investigations. Review the evidence rather than repeating the task. If a targeted correction fails, re-scope or seek stronger assistance instead of retrying indefinitely.
-- Prefer completion notifications to polling. Read results once when ready and intervene only when needed; cancel obsolete running work. Periodically compare representative runs using `/usage` or `--usage-output-file <file>` (main and subagent metrics), not a new accounting exercise for each task. Parallelism and max effort are not guarantees of credit savings.
+- Follow my explicit choices and project-specific rules first. Use scripts and ordinary tools for mechanical work. Keep short tasks and tightly coupled decisions in the current session. At the start of substantial work, decide which judgments to keep and delegate the rest in coherent assignments. Include model cost, cache use, and result integration in that choice; use the dated reference below.
+- Reassess the main model at task start and phase boundaries based on the work that stays with the main session after delegation. Favor Sol for sustained implementation or coordination. Favor Astra for open scientific or architectural decisions, including research design and interpretation around a delegated run. When a switch is warranted, give me a handoff and end the turn so I can switch.
+- Get a fresh, read-only review before committing substantial or sensitive changes. Prefer a comparably capable reviewer from another model family: Claude for OpenAI or MAI work, and OpenAI for Anthropic work. Report the gap if a suitable reviewer is unavailable.
 - Read the `coordinate-agents` skill when preparing a delegation, arranging an independent review, or preparing a main-model handoff.
 
 ## Dated price reference
@@ -40,8 +37,8 @@ Verified **2027-01-01**, GitHub Copilot default tier, **USD per 1M tokens**:
 | GPT-6.1 Terra | 1.00 | 0.05 | 1.25 | 5.00 |
 | GPT-6.2 Sol | 2.00 | 0.10 | 2.50 | 10.00 |
 | GPT-6.3 Astra | 8.00 | 0.40 | 10.00 | 40.00 |
-| Claude Sonnet 5.5 | 2.00 | 0.10 | 2.50 | 10.00 |
-| Claude Opus 5.5 | 4.00 | 0.20 | 5.00 | 20.00 |
+| Claude Sonnet 5.6 | 2.00 | 0.10 | 2.50 | 10.00 |
+| Claude Opus 5.6 | 4.00 | 0.20 | 5.00 | 20.00 |
 | Claude Fable 5.2 | 8.00 | 0.20 | 10.00 | 40.00 |
 | MAI Code 2 | 0.50 | 0.025 | N/A | 2.50 |
 | MAI Code 2 Flash | 0.05 | 0.005 | N/A | 0.25 |
